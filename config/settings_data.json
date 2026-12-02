@@ -150,6 +150,11 @@
         "type": "shopify://apps/kite-discount-free-gift/blocks/app-embed/2c7302c4-455d-4078-a829-48563ba26089",
         "disabled": true,
         "settings": {}
+      },
+      "7008068068935494874": {
+        "type": "shopify://apps/trusted-shops-reviews-and-more/blocks/trstd-login/2ae4ab38-7eb9-4d62-abe3-d4a5f27cbef2",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
